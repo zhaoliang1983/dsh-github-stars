@@ -22,13 +22,19 @@ DeepSeek Harness（DSH）插件：收藏 GitHub 优秀开源项目，自动抓�
 - DSH `>= 0.2.0-rc.2`
 - Node.js `>= 20.0.0`
 
-从 GitHub 安装并启用：
+从 npm 安装并启用：
+
+```bash
+dsh plugin --profile web add dsh-github-stars
+```
+
+或直接从 GitHub 安装：
 
 ```bash
 dsh plugin --profile web add github:zhaoliang1983/dsh-github-stars
 ```
 
-也可以在 DSH 插件市场收录后，在插件管理界面中搜索 **dsh-github-stars** 安装。插件清单里的 `dsh.bundle.patch` 会把宿主入口 `index.js` 注册到 profile，`dsh.client` 会让 Web 端加载 `client.js`。安装后刷新页面，左侧栏出现“GitHub 收藏”入口。
+已提交 DSH 插件市场收录，审核通过后也可以在插件管理界面中搜索 **dsh-github-stars** 安装。插件清单里的 `dsh.bundle.patch` 会把宿主入口 `index.js` 注册到 profile，`dsh.client` 会让 Web 端加载 `client.js`。安装后刷新页面，左侧栏出现“GitHub 收藏”入口。
 
 仓库地址：<https://github.com/zhaoliang1983/dsh-github-stars>。
 
