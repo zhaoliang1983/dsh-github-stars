@@ -1,0 +1,66 @@
+{
+  "name": "dsh-github-stars",
+  "version": "0.1.0",
+  "description": "GitHub 优秀项目收藏：自动抓取仓库资料、自动归类、支持自然语言检索。",
+  "type": "module",
+  "icon": "./icon.svg",
+  "main": "index.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zhaoliang1983/dsh-github-stars.git"
+  },
+  "homepage": "https://github.com/zhaoliang1983/dsh-github-stars#readme",
+  "bugs": {
+    "url": "https://github.com/zhaoliang1983/dsh-github-stars/issues"
+  },
+  "author": "zhaoliang1983",
+  "exports": {
+    ".": {
+      "default": "./index.js"
+    },
+    "./client": {
+      "default": "./client.js"
+    },
+    "./icon": "./icon.svg",
+    "./locale/en.json": "./locale/en.json",
+    "./locale/zh.json": "./locale/zh.json",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "manifestVersion": 1,
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": []
+    }
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "lib/**/*.js",
+    "icon.svg",
+    "locale/*.json",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20.0.0",
+    "dsh": ">=0.2.0-rc.2"
+  },
+  "scripts": {
+    "test": "node --test test/core.test.js"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "github",
+    "bookmarks",
+    "search"
+  ],
+  "license": "MIT"
+}

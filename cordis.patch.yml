@@ -1,0 +1,4 @@
+# dsh-github-stars bundle patch：向 profile 的插件名册追加一个宿主行。
+- insert:
+    - id: github-stars
+      name: dsh-github-stars
